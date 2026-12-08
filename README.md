@@ -41,7 +41,6 @@
   <img src="./assets/stack/css.svg" alt="CSS" width="102">
   <img src="./assets/stack/git.svg" alt="Git" width="102">
   <img src="./assets/stack/github.svg" alt="GitHub" width="102">
-  <img src="./assets/stack/react-native-webview.svg" alt="React Native WebView" width="102">
 </p>
 
 #### Telemetry
