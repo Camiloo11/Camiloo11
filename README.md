@@ -14,11 +14,24 @@
 
 #### Primary stack
 
-React Native · Expo · TypeScript · JavaScript · React · React Native WebView · HTML · CSS · Node.js
+<p align="center">
+  <img src="./assets/stack/react-native.svg" alt="React Native" width="128">
+  <img src="./assets/stack/expo.svg" alt="Expo" width="128">
+  <img src="./assets/stack/typescript.svg" alt="TypeScript" width="128">
+  <img src="./assets/stack/javascript.svg" alt="JavaScript" width="128">
+  <img src="./assets/stack/react.svg" alt="React" width="128">
+  <img src="./assets/stack/react-native-webview.svg" alt="React Native WebView" width="128">
+  <img src="./assets/stack/html.svg" alt="HTML" width="128">
+  <img src="./assets/stack/css.svg" alt="CSS" width="128">
+  <img src="./assets/stack/nodejs.svg" alt="Node.js" width="128">
+</p>
 
 #### Other tools I use
 
-Git · GitHub
+<p align="center">
+  <img src="./assets/stack/git.svg" alt="Git" width="128">
+  <img src="./assets/stack/github.svg" alt="GitHub" width="128">
+</p>
 
 #### Telemetry
 

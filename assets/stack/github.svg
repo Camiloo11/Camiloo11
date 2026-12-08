@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="124" viewBox="0 0 136 124" role="img" aria-labelledby="title">
+  <title id="title">GitHub</title>
+  <defs>
+    <path id="cut" d="M9 58C9 27 34 6 68 6S127 27 127 58V87Q127 98 117 101L79 115Q68 119 57 115L19 101Q9 98 9 87Z"/>
+    <clipPath id="edge"><use href="#cut"/></clipPath>
+    <pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".75" fill="#56544c"/>
+    </pattern>
+  </defs>
+  <use href="#cut" fill="#dfdacc" stroke="#313334" stroke-width="4.5" stroke-linejoin="round"/>
+  <use href="#cut" fill="#dfdacc" stroke="#f7edd8" stroke-width="2.4" stroke-linejoin="round"/>
+  <g clip-path="url(#edge)">
+    <circle cx="68" cy="48" r="30.5" fill="#fff5de" opacity=".54"/>
+    <path d="M-8 76C23 78 32 46 60 24C28 56 30 75-8 93Z" fill="url(#dots)" opacity=".69"/>
+    <path d="M84 74C103 64 114 42 142 41V55C118 51 110 68 84 78Z" fill="url(#dots)" opacity=".69"/>
+    <g fill="none" stroke="#56544c" stroke-linecap="round">
+      <path d="M1 69C24 67 30 47 42 35M94 64C113 54 115 38 139 36" stroke-width="1.15"/>
+      <path d="M-1 62C19 63 28 46 34 40M105 64C117 51 125 47 138 48" stroke-width=".7"/>
+    </g>
+    <g fill="#56544c">
+      <path d="m27 27 1.2 3.8L32 32l-3.8 1.2L27 37l-1.2-3.8L22 32l3.8-1.2zM108 19l.8 2.5 2.5.8-2.5.8-.8 2.5-.8-2.5-2.5-.8 2.5-.8z"/>
+      <circle cx="36" cy="25" r="1.1"/><circle cx="100" cy="35" r=".9"/><circle cx="111" cy="69" r="1.2"/><circle cx="32" cy="69" r=".8"/>
+    </g>
+    <g fill="#313334" color="#313334">
+      <g transform="translate(45 25) scale(1.91667)"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></g>
+    </g>
+    <path d="M0 78H136V125H0Z" fill="#313334"/>
+    <path d="M0 80H136" stroke="#dfdacc" stroke-width=".75"/>
+    <text x="68" y="96" fill="#fff5df" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle">GitHub</text>
+  </g>
+</svg>

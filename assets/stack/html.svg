@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="124" viewBox="0 0 136 124" role="img" aria-labelledby="title">
+  <title id="title">HTML</title>
+  <defs>
+    <path id="cut" d="M29 10H107L131 48L126 77L107 104H29L10 77L5 48Z"/>
+    <clipPath id="edge"><use href="#cut"/></clipPath>
+    <pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".75" fill="#684331"/>
+    </pattern>
+  </defs>
+  <use href="#cut" fill="#f0b28f" stroke="#392f2c" stroke-width="4.5" stroke-linejoin="round"/>
+  <use href="#cut" fill="#f0b28f" stroke="#f7edd8" stroke-width="2.4" stroke-linejoin="round"/>
+  <g clip-path="url(#edge)">
+    <circle cx="68" cy="48" r="30.5" fill="#fff5de" opacity=".54"/>
+    <path d="M-8 76C23 78 32 46 60 24C28 56 30 75-8 93Z" fill="url(#dots)" opacity=".69"/>
+    <path d="M84 74C103 64 114 42 142 41V55C118 51 110 68 84 78Z" fill="url(#dots)" opacity=".69"/>
+    <g fill="none" stroke="#684331" stroke-linecap="round">
+      <path d="M1 69C24 67 30 47 42 35M94 64C113 54 115 38 139 36" stroke-width="1.15"/>
+      <path d="M-1 62C19 63 28 46 34 40M105 64C117 51 125 47 138 48" stroke-width=".7"/>
+    </g>
+    <g fill="#684331">
+      <path d="m27 27 1.2 3.8L32 32l-3.8 1.2L27 37l-1.2-3.8L22 32l3.8-1.2zM108 19l.8 2.5 2.5.8-2.5.8-.8 2.5-.8-2.5-2.5-.8 2.5-.8z"/>
+      <circle cx="36" cy="25" r="1.1"/><circle cx="100" cy="35" r=".9"/><circle cx="111" cy="69" r="1.2"/><circle cx="32" cy="69" r=".8"/>
+    </g>
+    <g fill="#392f2c" color="#392f2c">
+      <g transform="translate(47 27) scale(1.75000)"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"/></g>
+    </g>
+    <path d="M0 78H136V125H0Z" fill="#392f2c"/>
+    <path d="M0 80H136" stroke="#f0b28f" stroke-width=".75"/>
+    <text x="68" y="96" fill="#fff5df" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle">HTML</text>
+  </g>
+</svg>
