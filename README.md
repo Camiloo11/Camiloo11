@@ -14,23 +14,34 @@
 
 #### Primary stack
 
+##### Mobile & web
+
 <p align="center">
   <img src="./assets/stack/react-native.svg" alt="React Native" width="128">
   <img src="./assets/stack/expo.svg" alt="Expo" width="128">
   <img src="./assets/stack/typescript.svg" alt="TypeScript" width="128">
-  <img src="./assets/stack/javascript.svg" alt="JavaScript" width="128">
   <img src="./assets/stack/react.svg" alt="React" width="128">
-  <img src="./assets/stack/react-native-webview.svg" alt="React Native WebView" width="128">
-  <img src="./assets/stack/html.svg" alt="HTML" width="128">
-  <img src="./assets/stack/css.svg" alt="CSS" width="128">
+  <img src="./assets/stack/nextjs.svg" alt="Next.js" width="128">
+  <img src="./assets/stack/tailwindcss.svg" alt="Tailwind CSS" width="128">
+</p>
+
+##### Backend & data
+
+<p align="center">
   <img src="./assets/stack/nodejs.svg" alt="Node.js" width="128">
+  <img src="./assets/stack/supabase.svg" alt="Supabase" width="128">
+  <img src="./assets/stack/mongodb.svg" alt="MongoDB" width="128">
 </p>
 
 #### Other tools I use
 
 <p align="center">
-  <img src="./assets/stack/git.svg" alt="Git" width="128">
-  <img src="./assets/stack/github.svg" alt="GitHub" width="128">
+  <img src="./assets/stack/javascript.svg" alt="JavaScript" width="102">
+  <img src="./assets/stack/html.svg" alt="HTML" width="102">
+  <img src="./assets/stack/css.svg" alt="CSS" width="102">
+  <img src="./assets/stack/git.svg" alt="Git" width="102">
+  <img src="./assets/stack/github.svg" alt="GitHub" width="102">
+  <img src="./assets/stack/react-native-webview.svg" alt="React Native WebView" width="102">
 </p>
 
 #### Telemetry

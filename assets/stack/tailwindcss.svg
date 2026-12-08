@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="124" viewBox="0 0 136 124" role="img" aria-labelledby="title">
+  <title id="title">Tailwind CSS</title>
+  <defs>
+    <path id="cut" d="M9 58C9 27 34 6 68 6S127 27 127 58V87Q127 98 117 101L79 115Q68 119 57 115L19 101Q9 98 9 87Z"/>
+    <clipPath id="edge"><use href="#cut"/></clipPath>
+    <pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".75" fill="#325b69"/>
+    </pattern>
+  </defs>
+  <use href="#cut" fill="#9ed8e9" stroke="#183c49" stroke-width="4.5" stroke-linejoin="round"/>
+  <use href="#cut" fill="#9ed8e9" stroke="#f7edd8" stroke-width="2.4" stroke-linejoin="round"/>
+  <g clip-path="url(#edge)">
+    <circle cx="68" cy="48" r="30.5" fill="#fff5de" opacity=".54"/>
+    <path d="M-8 76C23 78 32 46 60 24C28 56 30 75-8 93Z" fill="url(#dots)" opacity=".69"/>
+    <path d="M84 74C103 64 114 42 142 41V55C118 51 110 68 84 78Z" fill="url(#dots)" opacity=".69"/>
+    <g fill="none" stroke="#325b69" stroke-linecap="round">
+      <path d="M1 69C24 67 30 47 42 35M94 64C113 54 115 38 139 36" stroke-width="1.15"/>
+      <path d="M-1 62C19 63 28 46 34 40M105 64C117 51 125 47 138 48" stroke-width=".7"/>
+    </g>
+    <g fill="#325b69">
+      <path d="m27 27 1.2 3.8L32 32l-3.8 1.2L27 37l-1.2-3.8L22 32l3.8-1.2zM108 19l.8 2.5 2.5.8-2.5.8-.8 2.5-.8-2.5-2.5-.8 2.5-.8z"/>
+      <circle cx="36" cy="25" r="1.1"/><circle cx="100" cy="35" r=".9"/><circle cx="111" cy="69" r="1.2"/><circle cx="32" cy="69" r=".8"/>
+    </g>
+    <g fill="#183c49" color="#183c49">
+      <g transform="translate(45 25) scale(1.91667)"><path d="M12.001,4.8c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 C13.666,10.618,15.027,12,18.001,12c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C16.337,6.182,14.976,4.8,12.001,4.8z M6.001,12c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 c1.177,1.194,2.538,2.576,5.512,2.576c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C10.337,13.382,8.976,12,6.001,12z"/></g>
+    </g>
+    <path d="M0 78H136V125H0Z" fill="#183c49"/>
+    <path d="M0 80H136" stroke="#9ed8e9" stroke-width=".75"/>
+    <text x="68" y="96" fill="#fff5df" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle">Tailwind CSS</text>
+  </g>
+</svg>

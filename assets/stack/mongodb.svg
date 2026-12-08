@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="124" viewBox="0 0 136 124" role="img" aria-labelledby="title">
+  <title id="title">MongoDB</title>
+  <defs>
+    <path id="cut" d="M27 11H109Q125 11 125 28V86Q125 98 114 102L79 114Q68 117 57 114L22 102Q11 98 11 86V28Q11 11 27 11Z"/>
+    <clipPath id="edge"><use href="#cut"/></clipPath>
+    <pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".75" fill="#4b623d"/>
+    </pattern>
+  </defs>
+  <use href="#cut" fill="#c3d99c" stroke="#2a3e2b" stroke-width="4.5" stroke-linejoin="round"/>
+  <use href="#cut" fill="#c3d99c" stroke="#f7edd8" stroke-width="2.4" stroke-linejoin="round"/>
+  <g clip-path="url(#edge)">
+    <circle cx="68" cy="48" r="30.5" fill="#fff5de" opacity=".54"/>
+    <path d="M-8 76C23 78 32 46 60 24C28 56 30 75-8 93Z" fill="url(#dots)" opacity=".69"/>
+    <path d="M84 74C103 64 114 42 142 41V55C118 51 110 68 84 78Z" fill="url(#dots)" opacity=".69"/>
+    <g fill="none" stroke="#4b623d" stroke-linecap="round">
+      <path d="M1 69C24 67 30 47 42 35M94 64C113 54 115 38 139 36" stroke-width="1.15"/>
+      <path d="M-1 62C19 63 28 46 34 40M105 64C117 51 125 47 138 48" stroke-width=".7"/>
+    </g>
+    <g fill="#4b623d">
+      <path d="m27 27 1.2 3.8L32 32l-3.8 1.2L27 37l-1.2-3.8L22 32l3.8-1.2zM108 19l.8 2.5 2.5.8-2.5.8-.8 2.5-.8-2.5-2.5-.8 2.5-.8z"/>
+      <circle cx="36" cy="25" r="1.1"/><circle cx="100" cy="35" r=".9"/><circle cx="111" cy="69" r="1.2"/><circle cx="32" cy="69" r=".8"/>
+    </g>
+    <g fill="#2a3e2b" color="#2a3e2b">
+      <g transform="translate(45 25) scale(1.91667)"><path d="M17.193 9.555c-1.264-5.58-4.252-7.414-4.573-8.115-.28-.394-.53-.954-.735-1.44-.036.495-.055.685-.523 1.184-.723.566-4.438 3.682-4.74 10.02-.282 5.912 4.27 9.435 4.888 9.884l.07.05A73.49 73.49 0 0111.91 24h.481c.114-1.032.284-2.056.51-3.07.417-.296.604-.463.85-.693a11.342 11.342 0 003.639-8.464c.01-.814-.103-1.662-.197-2.218zm-5.336 8.195s0-8.291.275-8.29c.213 0 .49 10.695.49 10.695-.381-.045-.765-1.76-.765-2.405z"/></g>
+    </g>
+    <path d="M0 78H136V125H0Z" fill="#2a3e2b"/>
+    <path d="M0 80H136" stroke="#c3d99c" stroke-width=".75"/>
+    <text x="68" y="96" fill="#fff5df" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle">MongoDB</text>
+  </g>
+</svg>

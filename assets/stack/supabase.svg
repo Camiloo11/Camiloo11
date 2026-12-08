@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="124" viewBox="0 0 136 124" role="img" aria-labelledby="title">
+  <title id="title">Supabase</title>
+  <defs>
+    <path id="cut" d="M28 10H108L128 30V87L113 105H23L8 88V30Z"/>
+    <clipPath id="edge"><use href="#cut"/></clipPath>
+    <pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".75" fill="#38614e"/>
+    </pattern>
+  </defs>
+  <use href="#cut" fill="#a6dec2" stroke="#213f35" stroke-width="4.5" stroke-linejoin="round"/>
+  <use href="#cut" fill="#a6dec2" stroke="#f7edd8" stroke-width="2.4" stroke-linejoin="round"/>
+  <g clip-path="url(#edge)">
+    <circle cx="68" cy="48" r="30.5" fill="#fff5de" opacity=".54"/>
+    <path d="M-8 76C23 78 32 46 60 24C28 56 30 75-8 93Z" fill="url(#dots)" opacity=".69"/>
+    <path d="M84 74C103 64 114 42 142 41V55C118 51 110 68 84 78Z" fill="url(#dots)" opacity=".69"/>
+    <g fill="none" stroke="#38614e" stroke-linecap="round">
+      <path d="M1 69C24 67 30 47 42 35M94 64C113 54 115 38 139 36" stroke-width="1.15"/>
+      <path d="M-1 62C19 63 28 46 34 40M105 64C117 51 125 47 138 48" stroke-width=".7"/>
+    </g>
+    <g fill="#38614e">
+      <path d="m27 27 1.2 3.8L32 32l-3.8 1.2L27 37l-1.2-3.8L22 32l3.8-1.2zM108 19l.8 2.5 2.5.8-2.5.8-.8 2.5-.8-2.5-2.5-.8 2.5-.8z"/>
+      <circle cx="36" cy="25" r="1.1"/><circle cx="100" cy="35" r=".9"/><circle cx="111" cy="69" r="1.2"/><circle cx="32" cy="69" r=".8"/>
+    </g>
+    <g fill="#213f35" color="#213f35">
+      <g transform="translate(45 25) scale(1.91667)"><path d="M11.9 1.036c-.015-.986-1.26-1.41-1.874-.637L.764 12.05C-.33 13.427.65 15.455 2.409 15.455h9.579l.113 7.51c.014.985 1.259 1.408 1.873.636l9.262-11.653c1.093-1.375.113-3.403-1.645-3.403h-9.642z"/></g>
+    </g>
+    <path d="M0 78H136V125H0Z" fill="#213f35"/>
+    <path d="M0 80H136" stroke="#a6dec2" stroke-width=".75"/>
+    <text x="68" y="96" fill="#fff5df" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Supabase</text>
+  </g>
+</svg>
