@@ -12,6 +12,14 @@
 >
 > **Current objective.** Growing as a software developer while building thoughtful mobile experiences and exploring the intersection of technology, design, maps, and artificial intelligence.
 
+#### Primary stack
+
+React Native · Expo · TypeScript · JavaScript · React · React Native WebView · HTML · CSS · Node.js
+
+#### Other tools I use
+
+Git · GitHub
+
 #### Telemetry
 
 <p align="center">
